@@ -1,0 +1,6 @@
+a young robot learns to paint in a futuristic city in 2050
+
+Try also:
+  cineprompt plan "a haunted dark house where the lights whisper" --preset reels
+  cineprompt jobs "a rejected street vendor builds a food empire" --backend ltx
+  cineprompt plan "a robot and a child race across a neon city" --character "Milo, 10, red jacket, curly hair; same outfit every shot"
