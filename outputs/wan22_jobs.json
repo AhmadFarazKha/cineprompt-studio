@@ -1,0 +1,138 @@
+{
+  "title": "Young Robot Learns Paint Futuristic",
+  "backend": "wan2.2",
+  "model": "Wan 2.2 (Alibaba)",
+  "license": "Apache-2.0",
+  "audio": "silent \u2014 add dialogue/music in assembly",
+  "min_vram_gb": 8,
+  "preset": "youtube",
+  "total_duration_s": 30.0,
+  "jobs": [
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "wide shot of a young robot learns to paint in a futuristic city in 2050, establishing beat, slow aerial dolly-in, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630222,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 1,
+        "beat": "Establishing",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    },
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "medium shot of a young robot learns to paint in a futuristic city in 2050, introduction beat, gentle tracking shot, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630223,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 2,
+        "beat": "Introduction",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    },
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "close-up of a young robot learns to paint in a futuristic city in 2050, inciting moment beat, slow push-in, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630224,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 3,
+        "beat": "Inciting moment",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    },
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "medium close-up of a young robot learns to paint in a futuristic city in 2050, escalation beat, handheld follow, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630225,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 4,
+        "beat": "Escalation",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    },
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "dynamic wide shot of a young robot learns to paint in a futuristic city in 2050, climax beat, crane rise, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630226,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 5,
+        "beat": "Climax",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    },
+    {
+      "backend": "wan2.2",
+      "route": "comfyui",
+      "model": "Wan 2.2 (Alibaba)",
+      "workflow_inputs": {
+        "prompt": "wide shot of a young robot learns to paint in a futuristic city in 2050, resolution beat, slow pull-back, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+        "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker",
+        "seed": 800630227,
+        "width": 1920,
+        "height": 1080,
+        "fps": 24,
+        "duration_s": 5.0,
+        "shot": 6,
+        "beat": "Resolution",
+        "frames": 120,
+        "cfg": 6.0,
+        "steps": 30,
+        "sampler": "euler",
+        "scheduler": "simple"
+      }
+    }
+  ]
+}

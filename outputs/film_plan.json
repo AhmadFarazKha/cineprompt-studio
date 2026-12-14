@@ -1,0 +1,80 @@
+{
+  "title": "Young Robot Learns Paint Futuristic",
+  "logline": "a young robot learns to paint in a futuristic city in 2050",
+  "genre": "sci-fi",
+  "style": "neon teal and amber, volumetric haze",
+  "lens_language": "anamorphic lens, shallow depth of field",
+  "character_bible": "Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+  "seed": 800630221,
+  "preset": "youtube",
+  "shots": [
+    {
+      "index": 1,
+      "beat": "Establishing",
+      "shot_type": "wide shot",
+      "camera": "slow aerial dolly-in",
+      "duration_s": 5.0,
+      "visual_prompt": "wide shot of a young robot learns to paint in a futuristic city in 2050, establishing beat, slow aerial dolly-in, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "",
+      "audio_cue": "ambient sound design"
+    },
+    {
+      "index": 2,
+      "beat": "Introduction",
+      "shot_type": "medium shot",
+      "camera": "gentle tracking shot",
+      "duration_s": 5.0,
+      "visual_prompt": "medium shot of a young robot learns to paint in a futuristic city in 2050, introduction beat, gentle tracking shot, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "",
+      "audio_cue": "ambient sound design"
+    },
+    {
+      "index": 3,
+      "beat": "Inciting moment",
+      "shot_type": "close-up",
+      "camera": "slow push-in",
+      "duration_s": 5.0,
+      "visual_prompt": "close-up of a young robot learns to paint in a futuristic city in 2050, inciting moment beat, slow push-in, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "I want to paint the sky.",
+      "audio_cue": "ambient sound design"
+    },
+    {
+      "index": 4,
+      "beat": "Escalation",
+      "shot_type": "medium close-up",
+      "camera": "handheld follow",
+      "duration_s": 5.0,
+      "visual_prompt": "medium close-up of a young robot learns to paint in a futuristic city in 2050, escalation beat, handheld follow, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "",
+      "audio_cue": "ambient sound design"
+    },
+    {
+      "index": 5,
+      "beat": "Climax",
+      "shot_type": "dynamic wide shot",
+      "camera": "crane rise",
+      "duration_s": 5.0,
+      "visual_prompt": "dynamic wide shot of a young robot learns to paint in a futuristic city in 2050, climax beat, crane rise, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "",
+      "audio_cue": "sci-fi score swell"
+    },
+    {
+      "index": 6,
+      "beat": "Resolution",
+      "shot_type": "wide shot",
+      "camera": "slow pull-back",
+      "duration_s": 5.0,
+      "visual_prompt": "wide shot of a young robot learns to paint in a futuristic city in 2050, resolution beat, slow pull-back, neon teal and amber, volumetric haze, anamorphic lens, shallow depth of field, photorealistic, cinematic motion, character consistency: Same lead character in every shot: consistent face, hairstyle, outfit and colour palette; do not redesign the character between shots.",
+      "dialogue": "Then let us begin.",
+      "audio_cue": "sci-fi score swell"
+    }
+  ],
+  "total_duration_s": 30.0,
+  "export": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9"
+  },
+  "negative_prompt": "blurry, deformed hands, extra fingers, watermark, text overlay, low quality, distorted face, morphing, flicker"
+}
