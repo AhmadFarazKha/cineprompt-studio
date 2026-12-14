@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# Rendered clips / model weights are never committed
+models/
+renders/
+*.safetensors
+*.ckpt

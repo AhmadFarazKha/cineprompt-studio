@@ -1,0 +1,4 @@
+# CinePrompt Studio core is pure Python standard library — no dependencies.
+# Optional, only for regenerating the demo assets in outputs/:
+# Pillow>=10
+# A GPU backend (Wan 2.2 / LTX via ComfyUI, or a hosted API) renders the video.
